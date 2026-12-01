@@ -531,6 +531,9 @@ footer {
 
   .field.full { grid-column:auto; }
 }
+/* Added: keyboard focus for the existing clickable service cards */
+.service[role="button"] { cursor:pointer; }
+.service[role="button"]:focus-visible { outline:2px solid var(--yellow); outline-offset:4px; }
 </style>
 </head>
 
@@ -618,37 +621,37 @@ footer {
 
     <div class="services">
 
-      <article class="service">
+      <article class="service" data-service="Birthday Photography" role="button" tabindex="0" aria-label="Enquire about Birthday Photography">
         <div class="service-icon">◉</div>
         <h3>Birthday Photography</h3>
         <p>Portraits, celebration details and memorable moments.</p>
       </article>
 
-      <article class="service">
+      <article class="service" data-service="Family Functions" role="button" tabindex="0" aria-label="Enquire about Family Functions">
         <div class="service-icon">⌂</div>
         <h3>Family Functions</h3>
         <p>Natural moments and meaningful family memories.</p>
       </article>
 
-      <article class="service">
+      <article class="service" data-service="Wedding Events" role="button" tabindex="0" aria-label="Enquire about Wedding Events">
         <div class="service-icon">✳</div>
         <h3>Wedding Events</h3>
         <p>Event photography enquiries and creative album work.</p>
       </article>
 
-      <article class="service">
+      <article class="service" data-service="Photo Album Design" role="button" tabindex="0" aria-label="Enquire about Photo Album Design">
         <div class="service-icon">▧</div>
         <h3>Photo Album Design</h3>
         <p>Thoughtfully arranged layouts for treasured photographs.</p>
       </article>
 
-      <article class="service">
+      <article class="service" data-service="Poster Design" role="button" tabindex="0" aria-label="Enquire about Poster Design">
         <div class="service-icon">✎</div>
         <h3>Poster Design</h3>
         <p>Event posters, announcements and promotional graphics.</p>
       </article>
 
-      <article class="service">
+      <article class="service" data-service="Thumbnail Design" role="button" tabindex="0" aria-label="Enquire about Thumbnail Design">
         <div class="service-icon">▶</div>
         <h3>Thumbnail Design</h3>
         <p>Clear, engaging visuals for videos and social media.</p>
@@ -886,4 +889,5 @@ footer {
     </div>
 
     <div class="footer-links">
-  
+      <a href="https://www.instagram.com/VijayClicks25/"
+     
